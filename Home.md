@@ -7,3 +7,5 @@ If you want to load a custom server-setting.json file from a different folder yo
 example:
 
 `cmd > C:\Users\USERNAME\Desktop\Tools-for-Clusterio\Editor.ahk -file "C:\Users\USERNAME\Desktop\Tools-for-Clusterio\default-server-settings.json"`
+
+![](https://i.imgur.com/dIVRZtA.jpg)
